@@ -132,6 +132,8 @@ set encoding=utf-8
 set fileencoding=utf-8
 set backspace=indent,eol,start " make backspace behave properly in insert mode
 set showcmd " display incomplete commands
+set textwidth=80
+"set colorcolumn=80
 
 " a better menu in command mode
 set wildmenu
@@ -288,6 +290,7 @@ let g:vimwiki_list = [
             \ ]
 let g:vimwiki_global_ext = 0
 let g:vimwiki_use_calendar = 1
+let g:zettel_disable_front_matter = 1
 let g:zettel_format = "%y%m%d-%H%M-%title"
 let g:zettel_options = [
             \ { "template": '~/org/utils/templates/default.tmpl' }
